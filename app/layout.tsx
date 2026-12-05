@@ -1,19 +1,22 @@
-import type { Metadata, Viewport } from 'next'
-import type { ReactNode } from 'react'
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
-import './globals.css'
+import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: 'AIC Fellowship Iten', template: '%s | AIC Fellowship Iten' },
-  description: 'Africa Inland Church Fellowship Iten',
-}
+  title: {
+    default: "AIC Fellowship Iten",
+    template: "%s | AIC Fellowship Iten",
+  },
+  description: "Africa Inland Church Fellowship - Iten",
+};
 
 export const viewport: Viewport = {
-  width: 'device-width',
+  width: "device-width",
   initialScale: 1,
-  viewportFit: 'cover',
-}
+  viewportFit: "cover",
+};
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
@@ -30,5 +33,5 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Footer />
       </body>
     </html>
-  )
+  );
 }
