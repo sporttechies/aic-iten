@@ -1,3 +1,4 @@
+import { Church, Landmark } from "lucide-react";
 import type { Metadata } from "next";
 import Band from "@/components/Band";
 import TillImage from "@/components/TillImage";
@@ -8,6 +9,7 @@ import {
   H2,
   Lead,
   Quote,
+  Steps,
   Wrap,
 } from "@/components/ui";
 
@@ -30,27 +32,27 @@ export default function GivePage() {
 
         <H2>Give by M-Pesa Pay Bill</H2>
         <TillImage />
-        <ol className="list-decimal pl-[22px]">
-          <li className="py-1">
-            Open M-Pesa and select <b>Lipa na M-Pesa</b>.
-          </li>
-          <li className="py-1">
-            Choose <b>Pay Bill</b>.
-          </li>
-          <li className="py-1">Enter the PayBill number shown above.</li>
-          <li className="py-1">Enter YOUR NAME as the account number.</li>
-          <li className="py-1">
-            Enter the amount, then your M-Pesa PIN, and confirm.
-          </li>
-        </ol>
+        <Steps
+          items={[
+            <>
+              Open M-Pesa and select <b>Lipa na M-Pesa</b>.
+            </>,
+            <>
+              Choose <b>Pay Bill</b>.
+            </>,
+            "Enter the PayBill number shown above.",
+            "Enter YOUR NAME as the account number.",
+            "Enter the amount, then your M-Pesa PIN, and confirm.",
+          ]}
+        />
 
         <H2>Other ways to give</H2>
         <CardGrid>
-          <Card title="In person">
+          <Card title="In person" icon={Church}>
             Give during the offering at any Sunday service, or hand it to the
             church treasurer.
           </Card>
-          <Card title="Bank transfer">
+          <Card title="Bank transfer" icon={Landmark}>
             Bank, account name and account number to be added.
           </Card>
         </CardGrid>

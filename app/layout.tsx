@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -9,7 +9,12 @@ export const metadata: Metadata = {
     default: "AIC Fellowship Iten",
     template: "%s | AIC Fellowship Iten",
   },
-  description: "Africa Inland Church Fellowship - Iten",
+  description: "Africa Inland Church Fellowship Iten",
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/jpeg" }],
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
 };
 
 export const viewport: Viewport = {

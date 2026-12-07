@@ -1,4 +1,5 @@
-import type { EventItem } from '@/app/data'
+import { Clock } from "lucide-react";
+import type { EventItem } from "@/app/data";
 
 export default function EventRow({ e }: { e: EventItem }) {
   return (
@@ -9,9 +10,12 @@ export default function EventRow({ e }: { e: EventItem }) {
       </div>
       <div>
         <h3 className="text-[1.2rem] font-bold">{e.title}</h3>
-        <p className="text-mut">{e.time}</p>
+        <p className="flex items-center gap-1.5 text-mut">
+          <Clock size={16} className="text-brand" aria-hidden="true" />
+          {e.time}
+        </p>
         <p className="text-mut">{e.detail}</p>
       </div>
     </div>
-  )
+  );
 }
